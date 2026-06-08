@@ -1,0 +1,5 @@
+joao silva mora na rua das flores. seu telefone e email.
+nasceu no mes tres e trabalha na empresa xyz desde o ano passado.
+acesse o site para mais informacoes.
+todos os documentos sao importantes para a empresa. a analise de texto pode revelar padroes interessantes nos dados.
+palavras repetidas aparecem com maior frequencia na analise. este e um exemplo de texto para demonstrar as funcionalidades do sistema.
